@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 6c1ff8e2cce3ee141a9016e8f6f53e4a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5201611982951684170
+    second: TRY_HARDER_0
+  - first:
+      213: -946099892609764522
+    second: TRY_HARDER_1
+  - first:
+      213: -1310836191600598875
+    second: TRY_HARDER_2
+  - first:
+      213: -165613959647596445
+    second: TRY_HARDER_3
+  - first:
+      213: 7464385283799607534
+    second: TRY_HARDER_4
+  - first:
+      213: -3883538112591808544
+    second: TRY_HARDER_5
+  - first:
+      213: 2526913718598894542
+    second: TRY_HARDER_6
+  - first:
+      213: -546977582452702239
+    second: TRY_HARDER_7
+  - first:
+      213: -6625196916443345024
+    second: TRY_HARDER_8
+  - first:
+      213: 3890607699672035827
+    second: TRY_HARDER_9
+  - first:
+      213: -5195288670492695145
+    second: TRY_HARDER_10
+  - first:
+      213: 8217817018333107043
+    second: TRY_HARDER_11
+  - first:
+      213: -7173880397142586132
+    second: TRY_HARDER_12
+  - first:
+      213: 8934666274385364851
+    second: TRY_HARDER_13
+  - first:
+      213: 4268282382494554990
+    second: TRY_HARDER_14
+  - first:
+      213: 5052990090197723028
+    second: TRY_HARDER_15
+  - first:
+      213: 4572134708375940842
+    second: TRY_HARDER_16
+  - first:
+      213: -677913260091679382
+    second: TRY_HARDER_17
+  - first:
+      213: 4521366801785334179
+    second: TRY_HARDER_18
+  - first:
+      213: -8387055551842722432
+    second: TRY_HARDER_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TRY_HARDER_0
+      rect:
+        serializedVersion: 2
+        x: 5939
+        y: 3269
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4810470a86df2840800000000000000
+      internalID: 5201611982951684170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_1
+      rect:
+        serializedVersion: 2
+        x: 6029
+        y: 3239
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 653b5fa0927ced2f0800000000000000
+      internalID: -946099892609764522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_2
+      rect:
+        serializedVersion: 2
+        x: 6479
+        y: 3239
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0abe8cd69fecde0800000000000000
+      internalID: -1310836191600598875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_3
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 1709
+        width: 542
+        height: 1532
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360fb5d2bfe93bdf0800000000000000
+      internalID: -165613959647596445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_4
+      rect:
+        serializedVersion: 2
+        x: 6089
+        y: 3209
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8678b1ed2d69760800000000000000
+      internalID: 7464385283799607534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_5
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1709
+        width: 1232
+        height: 1382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7364799a6ea1ac0800000000000000
+      internalID: -3883538112591808544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_6
+      rect:
+        serializedVersion: 2
+        x: 2549
+        y: 1709
+        width: 1232
+        height: 1382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3062f83a6611320800000000000000
+      internalID: 2526913718598894542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_7
+      rect:
+        serializedVersion: 2
+        x: 4229
+        y: 1649
+        width: 1172
+        height: 1262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e30ec969ceb868f0800000000000000
+      internalID: -546977582452702239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_8
+      rect:
+        serializedVersion: 2
+        x: 5069
+        y: 2849
+        width: 152
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f816c91829e04a0800000000000000
+      internalID: -6625196916443345024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_9
+      rect:
+        serializedVersion: 2
+        x: 5279
+        y: 2879
+        width: 62
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1f95be6173ef530800000000000000
+      internalID: 3890607699672035827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_10
+      rect:
+        serializedVersion: 2
+        x: 5999
+        y: 1649
+        width: 572
+        height: 1532
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795eba1ea70a6e7b0800000000000000
+      internalID: -5195288670492695145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_11
+      rect:
+        serializedVersion: 2
+        x: 6899
+        y: 1649
+        width: 1172
+        height: 1262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36397eec90d8b0270800000000000000
+      internalID: 8217817018333107043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_12
+      rect:
+        serializedVersion: 2
+        x: 6959
+        y: 2879
+        width: 62
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec8d23a9c1417c90800000000000000
+      internalID: -7173880397142586132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_13
+      rect:
+        serializedVersion: 2
+        x: 7079
+        y: 2849
+        width: 152
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377076f73af4efb70800000000000000
+      internalID: 8934666274385364851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_14
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 89
+        width: 572
+        height: 1502
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b55a9663cfb3b30800000000000000
+      internalID: 4268282382494554990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_15
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 119
+        width: 542
+        height: 1292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497edc317b3df1640800000000000000
+      internalID: 5052990090197723028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_16
+      rect:
+        serializedVersion: 2
+        x: 3029
+        y: 89
+        width: 572
+        height: 1502
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee6bf50b4c737f30800000000000000
+      internalID: 4572134708375940842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_17
+      rect:
+        serializedVersion: 2
+        x: 4319
+        y: 89
+        width: 1022
+        height: 1262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d55bf4b719796f0800000000000000
+      internalID: -677913260091679382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_18
+      rect:
+        serializedVersion: 2
+        x: 5369
+        y: 119
+        width: 1352
+        height: 872
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9a8a7a62f1fbe30800000000000000
+      internalID: 4521366801785334179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TRY_HARDER_19
+      rect:
+        serializedVersion: 2
+        x: 6959
+        y: 89
+        width: 1022
+        height: 1262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d52f089613b9b80800000000000000
+      internalID: -8387055551842722432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TRY_HARDER_0: 5201611982951684170
+      TRY_HARDER_1: -946099892609764522
+      TRY_HARDER_10: -5195288670492695145
+      TRY_HARDER_11: 8217817018333107043
+      TRY_HARDER_12: -7173880397142586132
+      TRY_HARDER_13: 8934666274385364851
+      TRY_HARDER_14: 4268282382494554990
+      TRY_HARDER_15: 5052990090197723028
+      TRY_HARDER_16: 4572134708375940842
+      TRY_HARDER_17: -677913260091679382
+      TRY_HARDER_18: 4521366801785334179
+      TRY_HARDER_19: -8387055551842722432
+      TRY_HARDER_2: -1310836191600598875
+      TRY_HARDER_3: -165613959647596445
+      TRY_HARDER_4: 7464385283799607534
+      TRY_HARDER_5: -3883538112591808544
+      TRY_HARDER_6: 2526913718598894542
+      TRY_HARDER_7: -546977582452702239
+      TRY_HARDER_8: -6625196916443345024
+      TRY_HARDER_9: 3890607699672035827
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
